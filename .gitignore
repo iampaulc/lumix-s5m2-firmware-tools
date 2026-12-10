@@ -1,0 +1,5 @@
+ghidra_work/
+*.tmp*
+*.log
+*.zip
+S5m2_V37.bin
