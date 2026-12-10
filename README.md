@@ -19,3 +19,7 @@ Firmware container analysis and partition extraction (**Read-Only**) for **Panas
 node open-camera-firmware.mjs info S5m2_V37.bin
 node open-camera-firmware.mjs unpack S5m2_V37.bin decrypted_partitions/
 ```
+
+## Ghidra C Export (`ghidra_export/`)
+
+Headless Ghidra 12.2 (`ARM:LE:32:v7`) export on `05_program.bin` (0 functions; `flg=3` partitions remain AES-128-CBC encrypted without per-model key).
